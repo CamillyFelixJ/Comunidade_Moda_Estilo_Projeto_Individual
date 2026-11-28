@@ -122,11 +122,18 @@ body {
 }
 
 .titulo-principal {
-    font-family: 'Bodoni Moda', serif;
+    font-family: serif;
     font-size: 34px;
     font-weight: 500;
     line-height: 1.08;
     margin-bottom: 6px;
+    letter-spacing: 1px;         
+    color: #1A1A1A;              
+}
+
+.titulo-principal span {
+    color: #CE1B51;              
+    font-weight: 900;
 }
 
 .linha-cards {

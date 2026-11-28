@@ -7,14 +7,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dashboard | Your Style</title>
 
-    <script src="./js/sessao.js"></script>
+    <script src="../js/sessao.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 
     <link rel="icon" href="../assets/logo5.png">
     <link rel="stylesheet" href="../css/dashboards.css">
-    <link
-        href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Jost:ital,wght@0,100..900;1,100..900&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Jost:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 </head>
 
 <body>
@@ -33,12 +31,10 @@
         </div>
     </header>
 
-    <!-- Conteúdo Principal -->
     <main class="container">
 
-        <h1 class="titulo-principal">Seu painel</h1>
+        <h1 class="titulo-principal" id="titulo_dashboard">Seu painel</h1>
 
-        <!-- Linha dos 4 Cards superiores -->
         <section class="linha-cards">
 
             <div class="card">
@@ -293,6 +289,12 @@
 
 
         function verificarDashboard() {
+
+            var nome_usuario = sessionStorage.NOME_USUARIO;
+
+            if(nome_usuario){
+                document.getElementById("titulo_dashboard").innerHTML = `Dashboard de <span>${nome_usuario}</span>`;
+            }
 
             var id_usuario = sessionStorage.ID_USUARIO;
 
