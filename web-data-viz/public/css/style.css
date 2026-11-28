@@ -129,7 +129,7 @@ body{
 }
 
 .conteudo-inicial .tag{
-    font-size: 12px;
+    font-size: 15px;
     font-weight: 400;
     color: #CE1B51;
     letter-spacing: 1px;
@@ -154,7 +154,7 @@ body{
 }
 
 .conteudo-inicial p{
-    font-size: 15px;
+    font-size: 17px;
     line-height: 1.6;
     color:rgb(0, 0, 0);
     font-weight: 400;
@@ -172,7 +172,7 @@ body{
 .botoes-iniciais a {
     text-decoration: none;
     font-family: 'Jost', sans-serif;
-    font-size: 14px;
+    font-size: 17px;
     font-weight: 400;
     padding: 12px 24px;
     border-radius: 2px;
@@ -266,7 +266,7 @@ body{
 
 .conceito-titulo h2 {
     font-family: 'Jost', sans-serif; 
-    font-size: 18px;
+    font-size: 25   px;
     font-weight: 600;
     letter-spacing: 3px;
     color: black;
@@ -280,7 +280,7 @@ body{
 }
 
 .conteudo-conceito h3 {
-    font-family: 'Bodoni Moda', serif;
+    font-family: 'Playfair Display', serif;
     font-size: 40px;
     font-weight: 500;
     line-height: 1.2;
@@ -296,9 +296,9 @@ body{
 
 .conteudo-conceito p {
     font-family: 'Jost', sans-serif;
-    font-size: 1.05rem;
+    font-size: 1.3rem;
     line-height: 1.7;
-    color: rgb(41, 41, 41);
+    color: rgb(23, 23, 23);
     font-weight: 300;
 }
 
@@ -310,10 +310,11 @@ body{
 
 .explorar-section h2{
     font-family: 'Bodoni Moda', serif;
-    font-size: 35px;
-    font-weight: 500;
+    font-size: 40px;
+    font-weight: 700;
     color: black;
     margin-bottom: 50px;
+    letter-spacing: 2px;
     margin-top: -40px;
 }
 
@@ -342,8 +343,8 @@ body{
 
 .explorar-section .card .card-number {
   font-family: 'Jost', sans-serif;
-  font-size: 0.75rem;
-  font-weight: 400;
+  font-size: 0.85rem;
+  font-weight: 500;
   color: #CE1B51; 
   letter-spacing: 1px;
   display: block;
@@ -352,7 +353,7 @@ body{
 
 .explorar-section .card a{
     font-family: 'Bodoni Moda', serif;
-    font-size: 20px;
+    font-size: 25px;
     font-weight: lighter;
     color: black;
     margin-bottom: 8px;
@@ -366,7 +367,7 @@ body{
 
 .explorar-section .card p {
   font-family: 'Jost', sans-serif;
-  font-size: 15px;
+  font-size: 16px;
   line-height: 1.6;
   color: black;
   font-weight: 300;
@@ -380,17 +381,12 @@ body{
 
 .referencias-section h2{
     font-family: 'Bodoni Moda', serif;
-    font-size: 36px;
-    font-weight: 500;
+    font-size: 38px;
+    font-weight: 600;
     color: black;
     margin-top: -50px;
     margin-bottom: 20px;
     text-align: left;
-}
-
-.referencias-section h2 span {
-  font-style: italic;
-  font-weight: 400;
 }
 
 .referencias-section .card-grid {
@@ -420,8 +416,8 @@ body{
 
 .referencias-section .card h3 {
     font-family: 'Bodoni Moda', serif;
-    font-size: 20px;
-    font-weight: 500;
+    font-size: 22px;
+    font-weight: 600;
     color: #1A1A1A;
     margin-bottom: 9px;
     margin-top: 15px;
@@ -429,7 +425,7 @@ body{
 
 .referencias-section .card p {
   font-family: 'Jost', sans-serif;
-  font-size: 13px;
+  font-size: 15px;
   line-height: 1.5;
   color: black;
   font-weight: 300;
@@ -446,7 +442,7 @@ body{
 .quiz-box{
     background-color: #FCE0E9;
     width: 100%;
-    max-width: 900px;
+    max-width: 1000px;
     padding: 60px 40px;
     text-align: center;
     border-radius: 2px;
@@ -454,8 +450,8 @@ body{
 
 .quiz-box .caixa-pink{
     font-family: 'Jost', sans-serif;
-    font-size: 18px;
-    font-weight: 500;
+    font-size: 20px;
+    font-weight: 600;
     letter-spacing: 3px;
     color: #CE1B51; 
     display: block;
@@ -490,7 +486,7 @@ body{
 
 .quiz-action p{
     font-family: 'Jost', sans-serif;
-    font-size: 0.95rem;
+    font-size: 1.05rem;
     color: #CE1B51;
     font-weight: 400;
     margin: 0;
@@ -503,7 +499,7 @@ body{
     border: 1px solid #1A1A1A;
     padding: 12px 28px;
     font-family: 'Jost', sans-serif;
-    font-size: 14px;
+    font-size: 16px;
     font-weight: 400;
     text-decoration: none;
     border-radius: 2px;
