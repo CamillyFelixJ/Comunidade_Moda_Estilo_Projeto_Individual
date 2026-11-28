@@ -483,7 +483,7 @@ body {
 .footer {
     margin-top: auto;
     padding: 18px 32px;
-    background-color: #FFE4EC;
+    background-color: #ffcfdd;
     border-top: 1px solid rgba(26, 26, 26, 0.15);
     display: flex;
     justify-content: space-between;
@@ -503,7 +503,7 @@ body {
 .footer-brand p {
     font-family: 'Jost', sans-serif;
     font-size: 14px;
-    color: #666;
+    color: #191919;
     font-weight: 300;
 }
 
