@@ -126,7 +126,7 @@ body{
     display: flex;
     align-items: center;
     gap: 60px;
-    max-width: 1100px;
+    max-width: 115  0px;
     margin: 0 auto;
 }
 
@@ -148,7 +148,7 @@ body{
 
 .sobreMim-tag {
     color: #CE1B51;
-    font-size: 0.85rem;
+    font-size: 0.95rem;
     font-weight: 600;
     letter-spacing: 2px;
     text-transform: uppercase;
@@ -159,7 +159,7 @@ body{
 .sobreMim-texto h1 {
     font-family: 'Bodoni Moda', serif;
     font-size: 2.8rem;
-    font-weight: 400;
+    font-weight: 500;
     margin-bottom: 24px;
     color: #1A1A1A;
 }
@@ -169,9 +169,9 @@ body{
 }
 
 .sobreMim-texto p {
-    font-size: 1rem;
+    font-size: 1.2rem;
     line-height: 1.6;
-    color: #333;
+    color: #201e1e;
     margin-bottom: 16px;
     font-weight: 300;
 }
@@ -179,10 +179,10 @@ body{
 .sobreMim-texto .frase {
     border-left: 2px solid #CE1B51;
     padding-left: 16px;
-    margin-top: 30px;
-    font-family: 'Bodoni Moda', serif;
-    font-size: 1.3rem;
+    margin-top: 100px;
+    font-family: 'Playfair Display', serif;
     font-style: italic;
+    font-size: 1.5rem;
     color: #1A1A1A;
 }
 
@@ -219,13 +219,13 @@ body{
 .linha-tempo-texto h2 {
     font-family: 'Bodoni Moda', serif;
     font-size: 1.8rem;
-    font-weight: 400;
+    font-weight: 500;
     margin-bottom: 16px;
     color: #1A1A1A;
 }
 
 .linha-tempo-texto p {
-    font-size: 15px;
+    font-size: 18px;
     line-height: 1.6;
     color: black;
     font-weight: 300;
@@ -278,7 +278,7 @@ body{
 
 .galeria-tag {
     color: #CE1B51;
-    font-size: 15px;
+    font-size: 17px;
     font-weight: 600;
     letter-spacing: 2px;
     text-transform: uppercase;
@@ -289,13 +289,13 @@ body{
 .secao-galeria h2 {
     font-family: 'Bodoni Moda', serif;
     font-size: 40px;
-    font-weight: 400;
+    font-weight: 500;
     margin-top: 6px;
     margin-bottom: 8px;
 }
 
 .secao-galeria .subtitulo {
-    font-size: 15px;
+    font-size: 17px;
     color: black;
     font-weight: 300;
     margin-bottom: 30px;
