@@ -55,6 +55,8 @@ function cadastrar(req, res) {
         req.status(400).send("Preencha o seu e-mail!");
     } else if (senha == undefined || senha == "") {
         req.status(400).send("Preencha o seu senha!");
+    } else if (cpf.length != 11) {
+        req.status(400).send("CPF deve ter exatamente 11 dígitos numéricos!");
     } else {
 
         // Passe os valores como parâmetro e vá para o arquivo usuarioModel.js
