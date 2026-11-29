@@ -6,7 +6,7 @@ function salvar(req, res){
     var respostas = req.body.respostas;
 
     if(id_usuario == undefined){
-        res.status(400).send("O IDdo usuário não foi informado!");
+        res.status(400).send("O ID do usuário não foi informado!");
     }else if(respostas == undefined || respostas.length == 0){
         res.status(400).send("As respostas do quiz não foram informadas!")
     }else{
